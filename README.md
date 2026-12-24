@@ -50,13 +50,13 @@ Facebook Pixel Extension connects your Magento store with Facebook Ads Manager. 
 
 ## Pricing of the Magento 2 Facebook Pixel Extension
 
-Magefan Facebook Pixel Extension for Magento is available in three different plans designed for different store sizes and tracking needs. Each plan includes full integration with Meta Pixel thrhough dataset ID, GDPR compliance and script deferred loading.
+Magefan Facebook Pixel Extension for Magento is available in two different plans designed for different store sizes and tracking needs. Each plan includes full integration with Meta Pixel through dataset ID, GDPR compliance, and script deferred loading.
 
-More advanced plans include more checkout and cart events. Server side tracking with Conversion API, advanced matching and event deduplication.
+The advanced tier includes more checkout and cart events, server-side tracking with Conversion API, advanced matching, and event deduplication.
   
 <a href="https://magefan.com/magento-2-facebook-pixel-extension/pricing">
           <img
-            src="https://cm.magefan.com/wysiwyg/products/facebook-pixel-pricing-plans-magefan.png"
+            src="https://cm.magefan.com/wysiwyg/products/facebook-pixel-basic-and-extra-pricing-plans.png"
             alt="Plans and Pricing for Magento 2 Facebook Pixel Extension" />
         </a>
 
